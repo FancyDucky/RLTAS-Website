@@ -44,7 +44,8 @@
         "Bots you can control, rename, and rescale",
         "Works in LAN matches with other players",
         "Individual multiplayer physics",
-        "Garage tab to customize bot presets"
+        "Garage tab to customize bot presets",
+        "Map Merger: combine maps, trim scenery and swap skies live"
       ]
     }
   };
