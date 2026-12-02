@@ -1,25 +1,26 @@
-RLTAS 1.0.2
+1.0.7
+FIXES:
+- Fixed bakkesmod replay speed: playback now always uses your playback speed instead of your recording speed.
+- Fixed the debug log filling up with camera info every frame.
+- Fixed spawns in merged Hoops maps (including after reloading the map).
+- Fixed spawning under the map when merging Knockout maps.
+- Fixed Dropshot merged maps (field, goals and spawns).
+- Fixed flickering reflections in merged maps.
+- Multiball: balls now spread out evenly instead of stacking on the first ball.
 
-**Balls tab**
-- Up to 6 balls, each with its own settings.
-- Ball types: normal, puck, cube, basketball, beach ball, egg, pizza puck, football, spooky cube, anniversary, haunted, shoe, strike, World Cup, Ekin and Dropshot balls. Press "Load all ball types" once in free play to load them.
-- Per ball: size, gravity, bounciness, car hit power, its own top speed, curveball (with strength) and a magnet (nearest car or a goal).
+ADDITIONS
+- Unlock option in the Ball tab and Mirror Bot tab so balls/bots can move freely while recording.
 
-**Multiplayer TAS**
-- Up to 6 players.
-- Start and max boost per player; boost now drains like a match.
-- Player names stay with their player numbers when you switch players.
-- Bots without Bot AI stay parked (also with Physics on and after the reset key).
-
-**Mirror bots**
-- Ceiling mirror axis, a mirror axis per bot, and an "army" mode that puts every bot on your side.
-- "Disable demos" now works from the Mirror Bot tab.
-
-**Other**
-- Frame Editor: UNCAP CAR SPEED / UNCAP BALL SPEED.
-- Physics tab: Max ball speed (with Infinite) and Max car speed.
-- Right-click any slider to reset it.
-- New HELP tab with a link to rltas.com/how-to-use.
-- Get Tier opens the purchase page from anywhere (main menu, matches, free play).
-- Licenses are now signed by the license server, and work offline for 7 days after the last check.
-- Garage fixes (no more respawn loops, the picked car follows its player) and effect colors no longer change the supersonic trail.
+MAP MERGER:
+- AUDIO: Each map file now has Audio on/off and an Audio only option, so you can take the crowd, ambient sounds and music from one map and use them in another.
+- ASSET MODIFIER:
+  - Grouped assets now stay together when you move, rotate or scale them.
+  - New Scale gizmo (RT/LT on controller scales the selection).
+  - Duplicate assets with RB or right click.
+  - Delete duplicates with the Delete key or D-pad down.
+  - Switch gizmos with D-pad left/right.
+  - Press B (circle) to clear the selection, or again to leave Asset Modifier.
+  - Asset list filters: Shown / Hidden / Changed, plus an ALL MAPS view.
+  - Undo button moved beside Changed, hover tooltips on every tool, and colored X/Y/Z and Yaw/Pitch/Roll fields that match the gizmo colors.
+  - Far-away effects like beams and particles can now be picked with the crosshair, and clicking the same spot again cycles to the next asset behind it.
+  - New "How to use" window explaining every control.
