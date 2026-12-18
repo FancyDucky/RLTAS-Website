@@ -1834,7 +1834,8 @@ h2.eyebrow {
     cursor: zoom-in;
 }
 
-.help-shot.is-zoomed > img {
+/* While a screenshot is enlarged, hide its whole frame so no empty box shows behind it. */
+.help-shot.is-zoomed {
     visibility: hidden;
 }
 
@@ -1886,4 +1887,33 @@ h2.eyebrow {
 
 .help-shot-cross::after {
     transform: translate(-50%, -50%) rotate(-25deg);
+}
+
+.help-optional {
+    margin-top: 56px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+}
+
+.help-optional h3 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 0.4em;
+}
+
+.help-optional > .muted {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 20px;
+}
+
+.help-optional .notice {
+    margin: 0 0 24px;
+}
+
+/* A screenshot with a transparent background: no frame, so it sits on the card. */
+.help-shot--bare {
+    border: 0;
+    background: none;
+    border-radius: 0;
 }

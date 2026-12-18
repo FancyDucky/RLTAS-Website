@@ -11,7 +11,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com"/>
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet"/>
-        <link rel="stylesheet" href="../css/style.css?v=help9"/>
+        <link rel="stylesheet" href="../css/style.css?v=help12"/>
     </head>
     <body>
         <header class="site-header">
@@ -63,7 +63,7 @@
 
             <section class="section help-topic" id="download-blocked">
                 <div class="container" style="max-width: 900px;">
-                    <div class="section-head reveal">
+                    <div class="section-head center reveal">
                         <h2>My download got blocked!</h2>
                         <p class="muted">Browsers like Chrome, Brave and Edge often block <code>.dll</code> files simply because they are an uncommon download, not because anything was found in the file. You can tell the browser to keep it.</p>
                     </div>
@@ -72,21 +72,21 @@
                             <strong>Open your downloads</strong>
                             <p>Press <kbd>Ctrl</kbd> + <kbd>J</kbd> to open your browser's downloads page. You can also click the download icon in the toolbar and choose <em>Full download history</em>.</p>
                             <figure class="help-shot">
-                                <img src="../assets/images/help/blocked-popup.png" alt="Brave's download popup showing RLTAS.dll with the message Dangerous download blocked" width="317" height="192" loading="lazy"/>
+                                <img src="../assets/images/help/blocked-popup.png?v=2" alt="Chrome's download popup showing RLTAS.dll with the message Unverified download blocked" width="324" height="213" loading="lazy"/>
                             </figure>
                         </li>
                         <li>
                             <strong>Open the menu next to RLTAS.dll</strong>
                             <p>Find <code>RLTAS.dll</code> from <code>https://rltas.com</code> and click the three dots <strong style="display:inline">⋮</strong> on the right side of it.</p>
                             <figure class="help-shot">
-                                <img src="../assets/images/help/blocked-menu.png" alt="The downloads page with an arrow pointing at the three-dot menu beside the blocked RLTAS.dll" width="740" height="189" loading="lazy"/>
+                                <img src="../assets/images/help/blocked-menu.png?v=2" alt="Chrome's downloads page with an arrow pointing at the three-dot menu beside the blocked RLTAS.dll" width="725" height="250" loading="lazy"/>
                             </figure>
                         </li>
                         <li>
-                            <strong>Choose "Download dangerous file"</strong>
-                            <p>The file will finish downloading to your Downloads folder. In Edge this option is called <em>Keep</em>, then <em>Keep anyway</em>.</p>
+                            <strong>Choose "Download unverified file"</strong>
+                            <p>The file will finish downloading to your Downloads folder. In Brave this option is called <em>Download dangerous file</em>. In Edge it's <em>Keep</em>, then <em>Keep anyway</em>.</p>
                             <figure class="help-shot">
-                                <img src="../assets/images/help/blocked-keep.png" alt="The three-dot menu open, showing Delete from history and Download dangerous file" width="741" height="189" loading="lazy"/>
+                                <img src="../assets/images/help/blocked-keep.png?v=2" alt="The three-dot menu open, showing Delete from history and Download unverified file" width="732" height="249" loading="lazy"/>
                             </figure>
                         </li>
                     </ol>
@@ -96,7 +96,7 @@
 
             <section class="section section--alt help-topic" id="mod-out-of-date">
                 <div class="container" style="max-width: 900px;">
-                    <div class="section-head reveal">
+                    <div class="section-head center reveal">
                         <h2>"Mod is out of date, waiting for an update"</h2>
                         <p class="muted">This message comes from <strong>BakkesMod</strong>, not RLTAS. It shows up after Rocket League gets a patch: BakkesMod has to release its own update before it, or any plugin, can load again. BakkesMod usually updates within an hour or two of a Rocket League update.</p>
                     </div>
@@ -120,12 +120,37 @@
                             <p>Once BakkesMod has updated, restart Rocket League and RLTAS will load as normal.</p>
                         </li>
                     </ol>
+                    <div class="help-optional reveal">
+                        <h3>Can't wait? Inject anyway</h3>
+                        <p class="muted">You can turn off BakkesMod's safe mode and inject into the new Rocket League version before BakkesMod has updated.</p>
+                        <p class="notice">BakkesMod hasn't been updated for this version of Rocket League yet, so injecting anyway may cause instability and crashes. RLTAS and other plugins may not work properly until BakkesMod updates.</p>
+                        <ol class="steps">
+                            <li>
+                                <strong>Turn off safe mode</strong>
+                                <p>In the injector window, click <em>Settings</em>. If <em>Enable safe mode</em> has a tick next to it, click it to turn safe mode off.</p>
+                                <figure class="help-shot help-shot--bare">
+                                    <img src="../assets/images/help/safe-mode-menu.png?v=2" alt="The BakkesModInjectorCpp Settings menu open with Enable safe mode highlighted" width="350" height="233" loading="lazy"/>
+                                </figure>
+                            </li>
+                            <li>
+                                <strong>Choose "Yes" to inject anyway</strong>
+                                <p>With Rocket League running, BakkesMod asks if you want to try to inject into an unsupported version. Click <em>Yes</em>.</p>
+                                <figure class="help-shot">
+                                    <img src="../assets/images/help/inject-anyway.png" alt="BakkesMod asking: It seems like the mod is trying to inject in an unsupported version of Rocket League. Would you like to try to inject anyway? This may cause instability issues and crashes. Yes or No." width="483" height="124" loading="lazy"/>
+                                </figure>
+                            </li>
+                            <li>
+                                <strong>Turn safe mode back on later</strong>
+                                <p>Once BakkesMod has updated, tick <em>Enable safe mode</em> again so this doesn't happen by accident after the next patch.</p>
+                            </li>
+                        </ol>
+                    </div>
                 </div>
             </section>
 
             <section class="section help-topic" id="install-from-zip">
                 <div class="container" style="max-width: 900px;">
-                    <div class="section-head reveal">
+                    <div class="section-head center reveal">
                         <h2>Don't use "Install from ZIP"</h2>
                         <p class="muted">RLTAS is not installed through the BakkesMod plugin manager. The <em>Install from ZIP</em> button will not install it correctly.</p>
                     </div>
