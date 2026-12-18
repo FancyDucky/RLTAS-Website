@@ -1818,7 +1818,7 @@ h2.eyebrow {
 
 .help-shot {
     position: relative;
-    margin: 16px 0 0;
+    margin: 16px auto 0;
     border-radius: var(--radius-sm);
     overflow: hidden;
     border: 1px solid var(--border);
