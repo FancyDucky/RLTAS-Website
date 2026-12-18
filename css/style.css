@@ -1761,3 +1761,129 @@ h2.eyebrow {
         gap: 10px;
     }
 }
+
+/* ---------- Help page ---------- */
+.help-topics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.help-topic-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    padding: 22px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.help-topic-card:hover {
+    color: var(--text);
+    text-decoration: none;
+    border-color: var(--blue);
+    transform: translateY(-3px);
+}
+
+.help-topic-card strong {
+    font-family: var(--font-head);
+    font-size: 1.25rem;
+    line-height: 1.2;
+}
+
+.help-topic-card .muted {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+    .help-topics {
+        grid-template-columns: 1fr;
+    }
+}
+
+.help-topic {
+    padding: 72px 0;
+    scroll-margin-top: 70px;
+}
+
+.help-topic .section-head {
+    margin-bottom: 28px;
+}
+
+.help-shot {
+    position: relative;
+    margin: 16px 0 0;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    width: fit-content;
+    max-width: 100%;
+}
+
+.help-shot img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    cursor: zoom-in;
+}
+
+.help-shot.is-zoomed > img {
+    visibility: hidden;
+}
+
+.help-after {
+    margin: 22px 0 0;
+}
+
+.split--help {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+}
+
+.split--help .help-shot {
+    margin: 0 auto;
+}
+
+/* A screenshot of something NOT to do: greyed out with a red cross over it. */
+.help-shot--bad {
+    margin: 0 auto;
+    width: min(100%, 520px);
+    border-color: rgba(255, 77, 77, 0.45);
+}
+
+.help-shot--bad img {
+    width: 100%;
+    filter: grayscale(1) brightness(0.55);
+    cursor: default;
+}
+
+.help-shot-cross {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.help-shot-cross::before,
+.help-shot-cross::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 112%;
+    height: 9px;
+    border-radius: 5px;
+    background: #ff3b3b;
+    box-shadow: 0 0 24px rgba(255, 59, 59, 0.5);
+    transform: translate(-50%, -50%) rotate(25deg);
+}
+
+.help-shot-cross::after {
+    transform: translate(-50%, -50%) rotate(-25deg);
+}

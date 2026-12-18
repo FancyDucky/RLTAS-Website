@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Help | RLTAS</title>
+        <meta name="description" content="Fixes for common RLTAS problems: blocked downloads, BakkesMod out of date, and installing the plugin correctly."/>
+        <link rel="icon" href="/favicon.ico" sizes="48x48"/>
+        <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512"/>
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="../css/style.css?v=help9"/>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container">
+                <a class="brand" href="../" aria-label="RLTAS"><span class="brand-mark"><span class="brand-mark-fill">RLTAS</span></span></a>
+                <div class="news-bar" aria-live="polite">
+                    <div class="news-bar-track">
+                        <p class="news-bar-item">Welcome to RLTAS.com</p>
+                        <p class="news-bar-item" data-until="2027-01-01T05:00:00Z">HOLIDAY SALE: 30% off every tier and 50% off upgrades until New Year's at midnight (EST)!</p>
+                        <p class="news-bar-item">Version 1.0.8 is out now!</p>
+                        <p class="news-bar-item">Check the discord for updates and bug fixes!</p>
+                        <p class="news-bar-item">Welcome to RLTAS.com</p>
+                    </div>
+                </div>
+                <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+                <nav class="nav">
+                    <a href="../">Home</a>
+                    <a href="../how-to-use/">Learn More</a>
+                    <a href="../about/">About</a>
+                    <a href="../help/" aria-current="page">Help</a>
+                    <a class="btn btn--orange" href="../download/">Get RLTAS</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="section" style="padding-bottom: 24px;">
+                <div class="container" style="max-width: 900px;">
+                    <div class="page-head center">
+                        <span class="eyebrow">Help</span>
+                        <h1>Having trouble?</h1>
+                        <p class="muted">Fixes for the most common problems when downloading and installing RLTAS.</p>
+                    </div>
+                    <nav class="help-topics" aria-label="Help topics">
+                        <a class="help-topic-card" href="#download-blocked">
+                            <strong>My download got blocked!</strong>
+                            <span class="muted">Your browser stopped RLTAS.dll from downloading.</span>
+                        </a>
+                        <a class="help-topic-card" href="#mod-out-of-date">
+                            <strong>"Mod is out of date"</strong>
+                            <span class="muted">BakkesMod is waiting for an update after a patch.</span>
+                        </a>
+                        <a class="help-topic-card" href="#install-from-zip">
+                            <strong>Don't use "Install from ZIP"</strong>
+                            <span class="muted">Install the .dll into the plugins folder instead.</span>
+                        </a>
+                    </nav>
+                </div>
+            </section>
+
+            <section class="section help-topic" id="download-blocked">
+                <div class="container" style="max-width: 900px;">
+                    <div class="section-head reveal">
+                        <h2>My download got blocked!</h2>
+                        <p class="muted">Browsers like Chrome, Brave and Edge often block <code>.dll</code> files simply because they are an uncommon download, not because anything was found in the file. You can tell the browser to keep it.</p>
+                    </div>
+                    <ol class="steps reveal">
+                        <li>
+                            <strong>Open your downloads</strong>
+                            <p>Press <kbd>Ctrl</kbd> + <kbd>J</kbd> to open your browser's downloads page. You can also click the download icon in the toolbar and choose <em>Full download history</em>.</p>
+                            <figure class="help-shot">
+                                <img src="../assets/images/help/blocked-popup.png" alt="Brave's download popup showing RLTAS.dll with the message Dangerous download blocked" width="317" height="192" loading="lazy"/>
+                            </figure>
+                        </li>
+                        <li>
+                            <strong>Open the menu next to RLTAS.dll</strong>
+                            <p>Find <code>RLTAS.dll</code> from <code>https://rltas.com</code> and click the three dots <strong style="display:inline">⋮</strong> on the right side of it.</p>
+                            <figure class="help-shot">
+                                <img src="../assets/images/help/blocked-menu.png" alt="The downloads page with an arrow pointing at the three-dot menu beside the blocked RLTAS.dll" width="740" height="189" loading="lazy"/>
+                            </figure>
+                        </li>
+                        <li>
+                            <strong>Choose "Download dangerous file"</strong>
+                            <p>The file will finish downloading to your Downloads folder. In Edge this option is called <em>Keep</em>, then <em>Keep anyway</em>.</p>
+                            <figure class="help-shot">
+                                <img src="../assets/images/help/blocked-keep.png" alt="The three-dot menu open, showing Delete from history and Download dangerous file" width="741" height="189" loading="lazy"/>
+                            </figure>
+                        </li>
+                    </ol>
+                    <p class="muted help-after">Then follow the <a href="../download/#install-help">install steps</a> to move the file into your BakkesMod plugins folder.</p>
+                </div>
+            </section>
+
+            <section class="section section--alt help-topic" id="mod-out-of-date">
+                <div class="container" style="max-width: 900px;">
+                    <div class="section-head reveal">
+                        <h2>"Mod is out of date, waiting for an update"</h2>
+                        <p class="muted">This message comes from <strong>BakkesMod</strong>, not RLTAS. It shows up after Rocket League gets a patch: BakkesMod has to release its own update before it, or any plugin, can load again. BakkesMod usually updates within an hour or two of a Rocket League update.</p>
+                    </div>
+                    <ol class="steps reveal">
+                        <li>
+                            <strong>Wait for BakkesMod to update</strong>
+                            <p>There is nothing wrong with RLTAS or your install. Leave the BakkesMod injector open and give it an hour or two after the Rocket League patch.</p>
+                            <figure class="help-shot">
+                                <img src="../assets/images/help/mod-out-of-date.png" alt="The BakkesModInjectorCpp window showing: Mod is out of date, waiting for an update" width="349" height="183" loading="lazy"/>
+                            </figure>
+                        </li>
+                        <li>
+                            <strong>Check for updates</strong>
+                            <p>BakkesMod may not pick up the update on its own. In the injector window, click <em>File</em> &rarr; <em>Check for updates</em>.</p>
+                            <figure class="help-shot">
+                                <img src="../assets/images/help/check-for-updates.png" alt="The BakkesModInjectorCpp File menu open with Check for updates highlighted" width="348" height="149" loading="lazy"/>
+                            </figure>
+                        </li>
+                        <li>
+                            <strong>Restart Rocket League</strong>
+                            <p>Once BakkesMod has updated, restart Rocket League and RLTAS will load as normal.</p>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="section help-topic" id="install-from-zip">
+                <div class="container" style="max-width: 900px;">
+                    <div class="section-head reveal">
+                        <h2>Don't use "Install from ZIP"</h2>
+                        <p class="muted">RLTAS is not installed through the BakkesMod plugin manager. The <em>Install from ZIP</em> button will not install it correctly.</p>
+                    </div>
+                    <figure class="help-shot help-shot--bad reveal">
+                        <img src="../assets/images/help/install-from-zip.png?v=2" alt="The Install from ZIP button in the BakkesMod plugin manager. Do not use this button." width="346" height="161" loading="lazy"/>
+                        <span class="help-shot-cross" aria-hidden="true"></span>
+                    </figure>
+                    <p class="help-after">Instead, paste <code>RLTAS.dll</code> straight into your <code>%AppData%\bakkesmod\bakkesmod\plugins</code> folder. See <a href="../download/#install-help">Need more help installing?</a></p>
+                </div>
+            </section>
+
+            <section class="section" style="padding-top: 0;">
+                <div class="container">
+                    <div class="cta-band reveal">
+                        <h2>Want to learn more?</h2>
+                        <p class="muted">Join the Discord for guides, clips, and support.</p>
+                        <div class="hero-actions">
+                            <a class="btn btn--discord" href="https://discord.gg/YJCU3u9gMr" target="_blank" rel="noopener noreferrer">Join Discord</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <p>A Rocket League TAS plugin for BakkesMod. Not affiliated with Psyonix or Epic Games.</p>
+                    </div>
+                    <div>
+                        <h4>Plugin</h4>
+                        <ul>
+                            <li>
+                                <a href="../how-to-use/">Learn More</a>
+                            </li>
+                            <li>
+                                <a href="../download/">Download</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Info</h4>
+                        <ul>
+                            <li>
+                                <a href="../about/">About</a>
+                            </li>
+                            <li>
+                                <a href="../help/">Help</a>
+                            </li>
+                            <li>
+                                <a href="../how-to-use/#faq">FAQ</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>© <span data-year></span> RLTAS. All rights reserved.</span>
+                    <span>Rocket League is a trademark of Psyonix LLC.</span>
+                </div>
+            </div>
+        </footer>
+        <script src="../js/main.js?v=help3"></script>
+    </body>
+</html>

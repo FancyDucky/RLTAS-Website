@@ -49,9 +49,29 @@
   initMedia(document);
   window.RLTAS = { initMedia };
 
+  // ---------- Open a drop-down when a link points at it ----------
+  // A link like download/#install-help opens the <details> at (or inside) that id.
+  function openLinkedDetails() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const target = id && document.getElementById(id);
+    if (!target) return;
+    const details = target.matches("details")
+      ? target
+      : target.querySelector("details") || target.closest("details");
+    if (!details) return;
+    details.open = true;
+    target.classList.add("is-visible");
+    const jump = () => target.scrollIntoView({ block: "start" });
+    requestAnimationFrame(jump);
+    // Fonts and images can still shift the page, so jump again once it has loaded.
+    if (document.readyState !== "complete") window.addEventListener("load", jump, { once: true });
+  }
+  openLinkedDetails();
+  window.addEventListener("hashchange", openLinkedDetails);
+
   // ---------- Feature image lightbox ----------
   (function initFeatureZoom() {
-    const images = document.querySelectorAll(".feature-card .media img");
+    const images = document.querySelectorAll(".feature-card .media img, .help-shot:not(.help-shot--bad) img");
     if (!images.length) return;
 
     const popIn = "transform 0.42s cubic-bezier(0.22, 1, 0.36, 1)";
@@ -115,7 +135,7 @@
     function openZoom(img) {
       if (open || !img.naturalWidth) return;
       source = img;
-      sourceSlot = img.closest(".media");
+      sourceSlot = img.closest(".media, .help-shot");
       const from = img.getBoundingClientRect();
       const to = destRect(img);
 
